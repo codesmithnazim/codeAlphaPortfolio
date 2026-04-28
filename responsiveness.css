@@ -1,0 +1,654 @@
+@media screen and (min-width: 350px) and (max-width: 470px) {
+    .body {
+        width: 100vw;
+    }
+
+    .hero {
+        width: 100%;
+    }
+
+    .hero a {
+        font-size: 8px;
+    }
+
+    .intro {
+        padding: 20px;
+        color: yellow;
+        margin-top: 80px;
+        gap: 1rem;
+    }
+
+    .pic img {
+        height: 89%;
+        width: 90%;
+        border-radius: 116px;
+        margin: 4px;
+    }
+
+    .personal-info .name {
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .personal-info {
+        padding: 0.5rem;
+        width: 46%;
+        gap: 8px;
+    }
+
+    .personal-info .whoIam {
+        font-size: 10px;
+    }
+
+    .personal-info .name {
+        font-size: 16px;
+        font-weight: 700;
+    }
+
+    .intro .personal-info button {
+        width: 120px;
+        height: 32px;
+        padding: 0px;
+        gap: 7px;
+    }
+
+    .calltoaction p {
+        font-size: 9px;
+    }
+
+    .Apexcify-icon,
+    .codealpha-icon {
+        width: 55px;
+        height: 55px;
+        object-fit: fill;
+        border-radius: 6px;
+    }
+
+    .skills {
+        width: 100vw;
+    }
+
+    .bootstrap img {
+        height: 45px;
+        width: 45px;
+    }
+
+    .parent-of-each-testimonial-card {
+        width: 14rem;
+        height: 7rem;
+        border: 3px solid yellow;
+    }
+
+    .testimonial-card {
+        width: 100%;
+        height: 100%;
+    }
+
+    .testimonial-card p {
+        font-size: 10px;
+    }
+
+    .name-pic {
+        gap: 2px;
+
+    }
+
+    .testimonial-card img {
+        width: 30px;
+        height: 27px;
+        border-radius: 30px;
+    }
+
+    .testimonial-cards {
+        width: 100%;
+        padding: 20px;
+        justify-items: center;
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .skill-heading {
+        font-size: 14px;
+        height: 50px;
+        width: 250px;
+        letter-spacing: 6px;
+        line-height: 114.9%;
+        margin: 1rem auto;
+    }
+
+
+    .recent-work {
+        width: 100%;
+    }
+
+    .recent-work p {
+        width: 95%;
+        font-size: 14px
+    }
+
+    .skill-heading {
+        font-size: 14px;
+        height: 59px;
+        width: 298px;
+        letter-spacing: 6px;
+        line-height: 114.9%;
+        margin: 1rem auto;
+    }
+
+    .cards-container {
+        width: 100%;
+        padding: 16px;
+    }
+
+    .cards {
+        /* height: 345px; */
+        width: 100%;
+        border: 2px solid black;
+        gap: 5px;
+    }
+
+    .cards img {
+        border-radius: 6px 6px 0 0;
+        height: auto;
+    }
+
+    .card-info {
+        gap: 6px;
+        width: 100%;
+    }
+
+    .left,
+    .right {
+        width: 26px;
+        height: 26px;
+        border-radius: 16px;
+    }
+
+
+    .left {
+        left: 53px;
+        top: 322px;
+    }
+
+
+    .right {
+        right: 53px;
+        top: 322px;
+    }
+
+    .getInTouch {
+        width: 98%;
+        height: 614px;
+        padding: 2rem;
+    }
+}
+
+
+
+/* Queries For Small Mobile Screens */
+@media screen and (min-width:470px) and (max-width: 576px) {
+    .body {
+        width: 100vw;
+    }
+
+    .hero {
+        width: 100%;
+    }
+
+    .hero a {
+        font-size: 10px;
+    }
+
+    .intro {
+        padding: 20px;
+        color: yellow;
+        margin-top: 80px;
+        gap: 1rem;
+    }
+
+    .pic img {
+        height: 100%;
+        width: 94%;
+        border-radius: 116px;
+        margin: 4px;
+    }
+
+    .personal-info .name {
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .personal-info {
+        padding: 0.5rem;
+        width: 46%;
+        gap: 8px;
+    }
+
+    .personal-info .whoIam {
+        font-size: 10px;
+    }
+
+    .personal-info .name {
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    .intro .personal-info button {
+        width: 138px;
+        height: 32px;
+        padding: 0px;
+        gap: 10px;
+    }
+
+    .calltoaction p {
+        font-size: 9px;
+    }
+
+    .codealpha-icon {
+        width: 60px;
+        height: 60px;
+        object-fit: fill;
+        border-radius: 7px;
+    }
+
+    .skills {
+        width: 100vw;
+    }
+
+    .bootstrap img {
+        height: 50px;
+        width: 50px;
+    }
+
+    .parent-of-each-testimonial-card {
+        width: 14rem;
+        height: 7rem;
+        border: 3px solid yellow;
+    }
+
+    .testimonial-card {
+        width: 100%;
+        height: 100%;
+    }
+
+    .testimonial-card p {
+        font-size: 10px;
+    }
+
+    .name-pic {
+        gap: 2px;
+
+    }
+
+    .testimonial-card img {
+        width: 30px;
+        height: 27px;
+        border-radius: 30px;
+    }
+
+    .testimonial-cards {
+        width: 100%;
+        padding: 20px;
+        justify-items: center;
+    }
+
+
+
+    .recent-work {
+        width: 100%;
+    }
+
+    .recent-work p {
+        width: 95%;
+        font-size: 14px
+    }
+
+    .skill-heading {
+        font-size: 14px;
+        height: 59px;
+        width: 298px;
+        letter-spacing: 6px;
+        line-height: 114.9%;
+        margin: 1rem auto;
+    }
+
+    .cards-container {
+        width: 100%;
+    }
+
+    .cards {
+        /* height: 345px; */
+        width: 45%;
+        border: 2px solid black;
+        gap: 5px;
+    }
+
+    .cards img {
+        border-radius: 6px 6px 0 0;
+        height: auto;
+    }
+
+    .card-info {
+        gap: 6px;
+        width: 100%;
+    }
+
+    .left,
+    .right {
+        width: 26px;
+        height: 26px;
+        border-radius: 16px;
+    }
+
+
+    .left {
+        left: 40px;
+        top: 281px;
+    }
+
+
+    .right {
+        right: 40px;
+        top: 281px;
+    }
+
+    .getInTouch {
+        width: 100%;
+        height: 500px;
+    }
+
+
+    .getInTouch form {
+        gap: 12px
+    }
+}
+
+
+
+
+
+
+
+
+@media screen and (min-width:576px) and (max-width: 768px) {
+    .body {
+        width: 100vw;
+    }
+
+    .hero {
+        width: 100%;
+    }
+
+
+    .pic img {
+        height: 98%;
+        width: 91%;
+        border-radius: 197px;
+        margin: 4px;
+    }
+
+    .intro {
+        padding: 20px;
+        color: yellow;
+    }
+
+    .intro .personal-info button {
+
+        gap: 15px;
+    }
+
+    .personal-info {
+        padding: 0.5rem;
+        width: 46%;
+        gap: 1rem;
+    }
+
+    .personal-info .whoIam {
+        font-size: 12px;
+    }
+
+    .personal-info .name {
+        font-size: 29px;
+        font-weight: 700;
+    }
+
+    .intro .personal-info button {
+        width: 200px;
+        height: 41px;
+        padding: 5px;
+
+    }
+
+    .skills {
+        width: 90vw;
+    }
+
+    .recent-work {
+        width: 90vw;
+    }
+
+    .recent-work p {
+        width: 88%;
+    }
+
+    .skill-heading {
+        font-size: 14px;
+        height: 59px;
+        width: 298px;
+        letter-spacing: 6px;
+        line-height: 114.9%;
+        margin: 1rem auto;
+    }
+
+    .cards-container {
+        width: 100%;
+    }
+
+    .cards {
+        height: 345px;
+        width: 45%;
+        border: 2px solid black;
+        gap: 1rem;
+    }
+
+    .cards img {
+        border-radius: 6px 6px 0 0;
+    }
+
+    .card-info {
+        gap: 10px;
+        width: 219px;
+        height: 198px;
+    }
+
+    .getInTouch {
+        width: 100%;
+        height: 500px;
+    }
+
+    .form {
+        margin-top: 10px;
+        border: 3px solid black;
+    }
+
+    .parent-of-each-testimonial-card {
+        width: 14rem;
+        height: 7rem;
+        border: 3px solid yellow;
+    }
+
+    .testimonial-card {
+        width: 100%;
+        height: 100%;
+    }
+
+    .testimonial-card p {
+        font-size: 10px;
+    }
+
+    .name-pic {
+        gap: 2px;
+
+    }
+
+    .testimonial-card img {
+        width: 30px;
+        height: 27px;
+        border-radius: 30px;
+    }
+
+    .testimonial-cards {
+        width: 100%;
+        padding: 20px;
+        justify-items: center;
+    }
+
+    .left {
+        left: 38px;
+        top: 298px;
+    }
+
+    .right {
+        right: 38px;
+        top: 298px;
+    }
+}
+
+
+
+
+
+@media screen and (min-width:1400px) and (max-width: 1600px) {
+    .body {
+        width: 94vw;
+    }
+
+    .skills {
+        width: 80vw;
+    }
+
+    .recent-work {
+        width: 80vw;
+    }
+
+
+
+}
+
+
+
+@media screen and (min-width:1200px) and (max-width: 1400px) {
+    .body {
+        width: 96vw;
+    }
+
+    .intro {
+        padding: 0px;
+    }
+
+    .left {
+        left: 43px;
+        top: 298px;
+    }
+
+    .right {
+        right: 40px;
+        top: 298px;
+    }
+}
+
+
+
+@media screen and (min-width:992px) and (max-width:1200px) {
+    .body {
+        width: 98vw;
+    }
+
+    .hero {
+        width: 96%;
+    }
+
+    .intro {
+        gap: 4rem;
+        padding: 0;
+    }
+
+    .personal-info {
+        width: 48%;
+    }
+
+    .intro img {
+        width: 343px;
+        height: 350px;
+        border-radius: 172px;
+    }
+
+    .skills {
+        margin-top: 3.5rem;
+        width: 850px;
+    }
+}
+
+
+
+@media screen and (min-width:768px) and (max-width:992px) {
+    .body {
+        width: 100vw;
+    }
+
+    .hero {
+        width: 98%;
+    }
+
+    .intro {
+        padding: 0px;
+    }
+
+    .pic img {
+        width: 315px;
+        height: 330px;
+        border-radius: 156px;
+    }
+
+    .personal-info {
+        width: 46%;
+    }
+
+    .personal-info .name {
+        font-size: 29px;
+
+    }
+
+    .intro .personal-info button {
+        width: 268px;
+        height: 54px;
+        gap: 4px;
+    }
+
+    .skills {
+        width: 90vw;
+        gap: 8px;
+    }
+
+    .recent-work {
+        width: 90vw;
+    }
+
+    .getInTouch {
+        width: 90vw;
+    }
+
+    .form {
+        margin-top: 10px;
+        border: 3px solid black;
+    }
+
+    .left {
+        left: 38px;
+        top: 298px;
+    }
+
+    .right {
+        right: 38px;
+        top: 298px;
+    }
+}
